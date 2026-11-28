@@ -178,7 +178,7 @@ function PartnerCard({
 
   return (
     <motion.li
-      className="aspect-[9/8]"
+      className="aspect-[8/8]"
       variants={partnerCardVariants}
       custom={(row + column) * 0.09}
       initial={isInstant ? false : "hidden"}
@@ -231,15 +231,12 @@ function PartnerSlider() {
   });
 
   return (
-    <div
-      ref={wrapperRef}
-      className="flex w-full flex-col overflow-hidden lg:pt-[68px]"
-    >
+    <div ref={wrapperRef} className="flex w-full flex-col overflow-hidden">
       <div ref={sliderRef} className="keen-slider w-full">
         {PARTNER_PAGES.map((partners, page) => (
           <ul
             key={partners[0].id}
-            className="keen-slider__slide grid grid-cols-2 content-start gap-3 p-1 md:gap-4"
+            className="keen-slider__slide grid grid-cols-2 content-start gap-3 md:gap-4"
           >
             {partners.map((partner, index) => (
               <PartnerCard
@@ -274,18 +271,14 @@ function PartnerDescription() {
       <Reveal x={32} y={0}>
         <h2
           id="insurance-heading"
-          className="text-xl font-bold  leading-snug md:text-2xl"
+          className="mb-4 text-xl font-bold leading-snug xl:text-2xl"
         >
           Terhubung dengan Berbagai Mitra Layanan Kesehatan
         </h2>
-        <span
-          aria-hidden="true"
-          className="mb-6 mt-4 block h-1 w-full bg-none"
-        />
       </Reveal>
 
       <Reveal x={32} y={0} delay={0.1}>
-        <p className="mb-3 text-justify text-sm leading-relaxed md:text-base">
+        <p className="mb-3 text-justify text-sm leading-relaxed xl:text-base">
           RS Medika Lestari bekerja sama dengan sejumlah perusahaan dan penyedia
           asuransi untuk memudahkan pasien mendapatkan layanan kesehatan sesuai
           dengan kebutuhan mereka. Kerja sama ini juga membantu pasien
@@ -295,7 +288,7 @@ function PartnerDescription() {
       </Reveal>
 
       <Reveal x={32} y={0} delay={0.2}>
-        <p className="mb-8 text-justify text-sm leading-relaxed md:text-base">
+        <p className="mb-5 text-justify text-sm leading-relaxed xl:text-base">
           Setiap mitra memiliki ketentuan terkait penjaminan biaya dan
           administrasi yang perlu diperhatikan sebelum pasien menjalani
           perawatan. Karena itu, pasien dapat memperoleh informasi mengenai
@@ -320,18 +313,18 @@ export default function Insurance() {
   return (
     <section
       aria-labelledby="insurance-heading"
-      className="w-full overflow-hidden bg-[#f5f5f5] px-4 pb-15 pt-15 antialiased sm:px-6 lg:px-8"
+      className="w-full overflow-hidden bg-white px-4 pb-15 pt-15 antialiased sm:px-6 lg:px-8"
     >
-      <div className="mx-auto grid max-w-[1116px] grid-cols-1 shadow-md lg:grid-cols-2">
-        <div className="relative z-10 flex flex-col justify-center bg-[#003f88] px-6 py-12 text-white md:px-10 lg:order-2 lg:px-16">
+      <div className="mx-auto grid max-w-[1116px] grid-cols-1  lg:grid-cols-2">
+        <div className="relative z-10 flex flex-col justify-center bg-[#003f88] px-6 py-12 text-white md:px-10 lg:order-2 lg:px-10 lg:py-6 xl:px-16">
           <span
             aria-hidden="true"
-            className="absolute bottom-0 left-1/2 h-9 w-9 -translate-x-1/2 translate-y-1/2 rotate-45 bg-[#003f88] lg:bottom-auto lg:left-0 lg:top-1/2 lg:-translate-y-1/2"
+            className="absolute bottom-0 left-1/2 h-9 w-9 -translate-x-1/2 translate-y-1/2 rotate-45 bg-[#003f88] lg:bottom-auto lg:left-0 lg:top-[calc(50%-34px)] lg:-translate-y-1/2"
           />
           <PartnerDescription />
         </div>
 
-        <div className="flex min-w-0 flex-col justify-center bg-white px-4 py-12 md:px-10 lg:order-1 lg:px-12">
+        <div className="flex min-w-0 flex-col justify-center bg-white py-8 lg:order-1 lg:py-0 lg:pr-12">
           <PartnerSlider />
         </div>
       </div>

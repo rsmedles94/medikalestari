@@ -89,7 +89,7 @@ const NewsletterForm = () => {
 
   return (
     <form onSubmit={handleSubmit} className="w-full max-w-[460px]">
-      <label htmlFor="footer-newsletter" className="block text-base mb-2">
+      <label htmlFor="footer-newsletter" className="block text-base mb-2 leading-snug semibold">
         Kritik & saran :
       </label>
       <div className="flex w-full overflow-hidden rounded-md">
@@ -105,9 +105,9 @@ const NewsletterForm = () => {
         />
         <button
           type="submit"
-          className="shrink-0 cursor-pointer bg-[#e67e22] px-6 py-3 text-sm font-bold text-white transition-colors duration-700 hover:bg-[#3D8ECB]"
+          className="shrink-0 cursor-pointer bg-[#e67e22] px-6 py-3 text-sm font-semibold text-white transition-colors duration-700 hover:bg-[#3D8ECB] leading-snug"
         >
-          Kirim
+          Lanjutkan
         </button>
       </div>
     </form>

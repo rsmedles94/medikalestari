@@ -398,7 +398,7 @@ function PromoSection() {
     >
       <div className="absolute inset-x-0 bottom-0 top-1/3 z-0 bg-white" />
 
-      <div className="relative z-10 mx-auto max-w-[1190px] md:px-8">
+      <div className="relative z-10 mx-auto max-w-[1116px]">
         <Reveal className="mb-8">
           <h2
             id="promo-heading"
@@ -408,7 +408,7 @@ function PromoSection() {
           </h2>
         </Reveal>
 
-        <div ref={wrapperRef} className="relative w-full">
+        <div ref={wrapperRef} className="relative -mx-2 md:-mx-3">
           {showSkeleton && <PromoCardSkeleton count={4} />}
 
           {!isLoading && (
@@ -466,7 +466,7 @@ function WelcomeSection() {
       aria-labelledby="welcome-heading"
       className="relative z-10 w-full px-4 pb-16 pt-20 text-white sm:px-6 lg:px-8"
     >
-      <div className="mx-auto max-w-[1180px] md:px-8">
+      <div className="mx-auto max-w-[1116px]">
         <header className="mb-16 text-center">
           <Reveal y={20}>
             <Image

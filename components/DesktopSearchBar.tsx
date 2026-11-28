@@ -40,7 +40,7 @@ export const DesktopSearchBar: React.FC<DesktopSearchBarProps> = ({
 }) => {
   return (
     // Desktop Search Bar Container
-    <div className="hidden md:block absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-30 w-full max-w-5xl px-4">
+    <div className="hidden md:block absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-30 w-full max-w-[1180px] px-4 sm:px-6 lg:px-8">
       <section className="bg-white p-6 md:p-8 rounded-md border border-gray-200 w-full">
         <header className="mb-6">
           <h2 className="text-2xl font-bold text-[#003f88]">Temukan Dokter</h2>

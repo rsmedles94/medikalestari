@@ -133,8 +133,8 @@ function ServiceCard({ service }: { service: ServiceItem }) {
 
 export default function ServicesMenu() {
   return (
-    <section className="px-4 py-0 md:py-12">
-      <div className="mx-auto my-6 max-w-[1106px]">
+    <section className="px-4 py-0 sm:px-6 md:py-12 lg:px-8">
+      <div className="mx-auto my-6 max-w-[1116px]">
         <nav aria-label="Layanan Utama">
           <MotionConfig reducedMotion="user">
             <LazyMotion features={domAnimation}>

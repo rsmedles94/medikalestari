@@ -156,7 +156,7 @@ function StarRating({ rating, baseDelay, isVisible }: StarRatingProps) {
 function Avatar() {
   return (
     <span
-      className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#3D8ECB] md:h-16 md:w-16"
+      className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#003f88] md:h-16 md:w-16"
       aria-hidden="true"
     >
       <svg viewBox="0 0 24 24" className="h-7 w-7 fill-white md:h-8 md:w-8">
