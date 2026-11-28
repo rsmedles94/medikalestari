@@ -186,7 +186,7 @@ function PartnerCard({
     >
       <figure
         tabIndex={isFocusable ? 0 : -1}
-        className="group relative h-full w-full overflow-hidden border-2 border-[#003f88] bg-white shadow-md outline-none focus-visible:border-[#f4cf3d]"
+        className="group relative h-full w-full overflow-hidden border-2 border-[#003f88] bg-white outline-none focus-visible:border-[#f4cf3d]"
       >
         <div className="absolute inset-y-0 left-[22%] right-0 transition-all duration-500 ease-out group-hover:left-0 group-focus:left-0 motion-reduce:transition-none">
           <Image
