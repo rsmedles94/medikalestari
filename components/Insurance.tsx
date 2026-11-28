@@ -274,7 +274,7 @@ function PartnerDescription() {
       <Reveal x={32} y={0}>
         <h2
           id="insurance-heading"
-          className="text-xl font-bold uppercase leading-snug md:text-2xl"
+          className="text-xl font-bold  leading-snug md:text-2xl"
         >
           Terhubung dengan Berbagai Mitra Layanan Kesehatan
         </h2>

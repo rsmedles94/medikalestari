@@ -503,7 +503,7 @@ function WelcomeSection() {
         </ul>
 
         <motion.hr
-          className="mt-16 border-white/10"
+          className="mt-16 border-white/50"
           initial={reduceMotion ? false : { scaleX: 0, opacity: 0 }}
           whileInView={{ scaleX: 1, opacity: 1 }}
           viewport={REVEAL_VIEWPORT}
