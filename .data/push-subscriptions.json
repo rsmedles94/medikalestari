@@ -46,5 +46,13 @@
       "p256dh": "BL69axSRNC5vdq494bzwA6KpVv1UNc6fWWDYEGDfed_wnta-uaWf3gp6aAGxE-hMqNUNlWyMoQw6IfNrpec_uUI",
       "auth": "276iZDl0BfdNScbTiWr_Zw"
     }
+  },
+  {
+    "endpoint": "https://fcm.googleapis.com/fcm/send/dabK8NPjwEA:APA91bEsWkFkytlXLuZg5xpCZnghInhchwLb_m6J5_UIPE2qiRP-3PGluA9AchgpFWDpo-qyUuzb8omV84vLlM8VQNUui8FPs3J-t5Z2nspAwDFXTo3Bx0y7HOUvaupFgqPooH3oEci2",
+    "expirationTime": null,
+    "keys": {
+      "p256dh": "BGfg-vYhSe8GHL6MaM7wiYobjBpH8LvU-Wr-MBlz3QJKk3-1zVlo4wn-FHGu4-5UtJQDTRwUmGZ_CP2UUkVxUOI",
+      "auth": "v91ZQT60RhMKIG0vs_zsQQ"
+    }
   }
 ]

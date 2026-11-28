@@ -5,6 +5,7 @@ import PromoKesehatan from "@/components/PromoKesehatan";
 import MadingSection from "@/components/MadingSection";
 import { PageTracker } from "@/components/PageTracker";
 import FlottingButton from "@/components/FlottingButton";
+import Insurance from "@/components/Insurance";
 
 export default async function Home() {
   return (
@@ -14,6 +15,7 @@ export default async function Home() {
         <HeroSection />
         <ServicesMenu />
         <PromoKesehatan />
+        <Insurance/>
         <ServiceSection />
         <MadingSection />
         <FlottingButton />
