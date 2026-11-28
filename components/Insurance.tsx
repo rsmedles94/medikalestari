@@ -280,7 +280,7 @@ function PartnerDescription() {
         </h2>
         <span
           aria-hidden="true"
-          className="mb-6 mt-4 block h-1 w-full bg-[#e67e22]"
+          className="mb-6 mt-4 block h-1 w-full bg-none"
         />
       </Reveal>
 
@@ -307,9 +307,9 @@ function PartnerDescription() {
       <Reveal x={32} y={0} delay={0.3}>
         <Link
           href="/tentang-kami"
-          className="inline-block bg-[#e67e22] px-6 py-2 text-xs font-semibold  text-white transition-colors duration-700 hover:bg-[#3D8ECB] md:text-sm"
+          className="inline-block text-xs font-semibold text-white underline-offset-4 transition-colors duration-700 hover:text-[#e67e22] hover:underline md:text-sm"
         >
-          Kenali Kami Lebih Dekat
+          <span aria-hidden="true">→</span> Kenali Kami Lebih Dekat
         </Link>
       </Reveal>
     </>
@@ -320,9 +320,9 @@ export default function Insurance() {
   return (
     <section
       aria-labelledby="insurance-heading"
-      className="w-full overflow-hidden bg-[#f5f5f5] px-4 pb-20 pt-15 antialiased sm:px-6 lg:px-8"
+      className="w-full overflow-hidden bg-[#f5f5f5] px-4 pb-15 pt-15 antialiased sm:px-6 lg:px-8"
     >
-      <div className="mx-auto grid max-w-[1200px] grid-cols-1 shadow-md lg:grid-cols-2">
+      <div className="mx-auto grid max-w-[1116px] grid-cols-1 shadow-md lg:grid-cols-2">
         <div className="relative z-10 flex flex-col justify-center bg-[#003f88] px-6 py-12 text-white md:px-10 lg:order-2 lg:px-16">
           <span
             aria-hidden="true"
