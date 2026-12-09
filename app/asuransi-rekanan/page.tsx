@@ -67,7 +67,7 @@ export default function AsuransiRekanPage() {
       className="w-full bg-white min-h-screen text-slate-800 relative mb-20"
       aria-label="Asuransi dan Rekanan"
     >
-      <div className="max-w-[1139px] w-full mx-auto px-4 py-8 md:py-8">
+      <div className="max-w-[1139px] w-full mx-auto px-4 py-8 md:py-8 xl:max-w-none xl:px-[18vw]">
         {/* breadcrumb & judul */}
         <div className="pt-0 md:pt-9 pb-12">
           <motion.nav

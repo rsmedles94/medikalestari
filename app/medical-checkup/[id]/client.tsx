@@ -268,7 +268,7 @@ Keluhan/Catatan: ${formData.keluhan}`;
     <article className="min-h-screen bg-white mb-20 w-full">
       {/* Breadcrumb */}
       <nav
-        className="w-full max-w-[1139px] mx-auto px-4 pt-8 md:pt-16 md:mt-1"
+        className="w-full max-w-[1139px] mx-auto px-4 pt-8 md:pt-16 md:mt-1 xl:max-w-none xl:px-[18vw]"
         aria-label="Breadcrumb"
       >
         <ol className="flex items-center gap-1 text-sm font-normal text-gray-600">
@@ -300,7 +300,7 @@ Keluhan/Catatan: ${formData.keluhan}`;
         </ol>
       </nav>
 
-      <div className="w-full max-w-[1139px] mx-auto px-4 py-4 md:py-4">
+      <div className="w-full max-w-[1139px] mx-auto px-4 py-4 md:py-4 xl:max-w-none xl:px-[18vw]">
         {/* Hero Section */}
         <section className="grid md:grid-cols-2 gap-8 mb-12">
           {/* Image */}

@@ -513,7 +513,7 @@ const DoctorSection = ({
         )}
       </AnimatePresence>
 
-      <div className="mx-auto w-full max-w-[1139px] px-4 py-8 md:py-8">
+      <div className="mx-auto w-full max-w-[1139px] px-4 py-8 md:py-8 xl:max-w-none xl:px-[18vw]">
         {/* breadcrumb & judul */}
         <header className="pb-12 pt-0 md:pt-9">
           <nav

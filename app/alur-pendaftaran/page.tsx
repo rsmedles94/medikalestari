@@ -131,7 +131,7 @@ export default function AlurPendaftaran() {
     <main className="min-h-screen bg-[#f7f9fb] text-slate-900">
       {/* HEADER HALAMAN + TAHAPAN PENDAFTARAN */}
       <div className="w-full bg-[#f7f9fb] pb-12 pt-8 md:pb-16 md:pt-15">
-        <div className="mx-auto max-w-[1172px] px-4 py-0 md:px-8 md:py-2">
+        <div className="mx-auto max-w-[1172px] px-4 py-0 md:px-8 md:py-2 xl:max-w-none xl:px-[18vw]">
           <header className="border-b border-slate-200 pb-6 md:pb-8">
             <motion.nav
               className="mb-6"
@@ -295,7 +295,7 @@ export default function AlurPendaftaran() {
         aria-labelledby="faq-heading"
         className="w-full border-y border-slate-200 bg-slate-50/70 py-12 md:py-16"
       >
-        <div className="mx-auto max-w-[1172px] px-4 md:px-8">
+        <div className="mx-auto max-w-[1172px] px-4 md:px-8 xl:max-w-none xl:px-[18vw]">
           <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
             <header className="lg:col-span-4">
               <h2
@@ -361,7 +361,7 @@ export default function AlurPendaftaran() {
         aria-labelledby="kontak-heading"
         className="bg-white py-12 pb-20 md:py-16"
       >
-        <div className="mx-auto max-w-[1172px] px-4 md:px-8">
+        <div className="mx-auto max-w-[1172px] px-4 md:px-8 xl:max-w-none xl:px-[18vw]">
           <div className="border border-slate-200">
             <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_300px]">
               <div className="p-6 md:p-9">

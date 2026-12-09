@@ -89,7 +89,10 @@ const NewsletterForm = () => {
 
   return (
     <form onSubmit={handleSubmit} className="w-full max-w-[460px]">
-      <label htmlFor="footer-newsletter" className="block text-base mb-2 leading-snug semibold">
+      <label
+        htmlFor="footer-newsletter"
+        className="block text-base mb-2 leading-snug semibold"
+      >
         Kritik & saran :
       </label>
       <div className="flex w-full overflow-hidden rounded-md">
@@ -122,9 +125,9 @@ interface FooterContentProps {
 const FooterContent = ({ onOpenBooking }: FooterContentProps) => (
   <div className="bg-[#003f88] text-white">
     {/*  Kontainer Utama  */}
-    <div className="max-w-[1310px] mx-auto px-8 md:px-16 py-16 md:py-24">
+    <div className="max-w-[1310px] mx-auto px-8 md:px-16 py-16 md:py-24 xl:max-w-none xl:px-[18vw]">
       {/* Menu: Logo, Tautan Cepat, Spesialis */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-12 gap-y-12 pb-12">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-8 gap-y-12 pb-12">
         {/* Logo & Deskripsi */}
         <div className="lg:col-span-4 flex flex-col items-start gap-6">
           <Image

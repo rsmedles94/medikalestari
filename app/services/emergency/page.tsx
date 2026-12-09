@@ -27,7 +27,7 @@ export default function Emergency() {
   return (
     <div className="min-h-screen bg-white text-slate-900">
       {/* BREADCRUMB & TITLE SECTION */}
-      <header className="max-w-[1106px] mx-auto px-4 md:px-0 pt-8 md:pt-16 pb-6">
+      <header className="max-w-[1106px] mx-auto px-4 md:px-0 pt-8 md:pt-16 pb-6 xl:max-w-none xl:px-[18vw]">
         <nav
           aria-label="Breadcrumb"
           className="flex items-center gap-1 text-[14px] font-normal text-gray-300 mb-4"
@@ -44,7 +44,7 @@ export default function Emergency() {
       </header>
 
       {/* Konten Utama */}
-      <main className="max-w-[1106px] mx-auto px-4 md:px-0 pb-16">
+      <main className="max-w-[1106px] mx-auto px-4 md:px-0 pb-16 xl:max-w-none xl:px-[18vw]">
         {/* Banner Utama - Panggilan Darurat */}
         <section
           aria-labelledby="emergency-heading"

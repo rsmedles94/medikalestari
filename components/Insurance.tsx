@@ -313,9 +313,9 @@ export default function Insurance() {
   return (
     <section
       aria-labelledby="insurance-heading"
-      className="w-full overflow-hidden bg-white px-4 pb-15 pt-15 antialiased sm:px-6 lg:px-8"
+      className="w-full overflow-hidden bg-white px-4 pb-15 pt-15 antialiased sm:px-6 lg:px-8 xl:px-[18vw]"
     >
-      <div className="mx-auto grid max-w-[1116px] grid-cols-1  lg:grid-cols-2">
+      <div className="mx-auto grid max-w-[1116px] grid-cols-1 lg:grid-cols-2 xl:max-w-none">
         <div className="relative z-10 flex flex-col justify-center bg-[#003f88] px-6 py-12 text-white md:px-10 lg:order-2 lg:px-10 lg:py-6 xl:px-16">
           <span
             aria-hidden="true"

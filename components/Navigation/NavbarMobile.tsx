@@ -26,7 +26,7 @@ export interface NavbarMobileProps {
 /* DATA                                                       */
 /* ========================================================= */
 
-const DESKTOP_QUERY = "(min-width: 768px)";
+const DESKTOP_QUERY = "(min-width: 1024px)";
 
 const MENU_DATA: Record<string, string[]> = {
   "Fasilitas & Layanan": [
@@ -301,7 +301,7 @@ export default function NavbarMobile({ logoNode }: NavbarMobileProps) {
   };
 
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       {/* top bar */}
       <motion.div
         initial={{ height: "auto", opacity: 1 }}

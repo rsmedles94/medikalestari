@@ -67,7 +67,7 @@ export default function KetersediaanKamarPage() {
 
   return (
     <main className="min-h-screen bg-white pb-28 md:pb-12">
-      <div className="max-w-[1139px] w-full mx-auto px-4">
+      <div className="max-w-[1139px] w-full mx-auto px-4 xl:max-w-none xl:px-[18vw]">
         {/* Breadcrumb */}
         <div className="pt-8 md:pt-17 pb-2 md:pb-4">
           <nav

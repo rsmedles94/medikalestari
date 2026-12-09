@@ -46,7 +46,7 @@ const AboutUs = () => {
       {/* breadcrumb tentang kami */}
       <section
         aria-labelledby="about-heading"
-        className="max-w-[1160px] mx-auto px-6 pt-8 pb-4 lg:py-20"
+        className="max-w-[1160px] mx-auto px-6 pt-8 pb-4 lg:py-20 xl:max-w-none xl:px-[18vw]"
       >
         <header className="mb-4 lg:mb-12 border-b border-slate-100 pb-6 md:py-9">
           <nav
@@ -120,7 +120,7 @@ const AboutUs = () => {
       {/* sejarah & visi-misi-motto */}
       <section
         aria-label="Sejarah, Visi, Misi, dan Motto"
-        className="max-w-[1160px] mx-auto px-6 pb-24"
+        className="max-w-[1160px] mx-auto px-6 pb-24 xl:max-w-none xl:px-[18vw]"
       >
         <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-8 items-stretch">
           {/* sejarah di sisi kiri */}

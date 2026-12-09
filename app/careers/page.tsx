@@ -297,7 +297,7 @@ ${resumeUrl ? `\nResume: ${resumeUrl}` : ""}
       )}
 
       {/* breadcrumb */}
-      <div className="max-w-293.75 mx-auto px-4 md:px-8 pt-10 md:pt-18 md:-mt-1">
+      <div className="max-w-293.75 mx-auto px-4 md:px-8 xl:max-w-none xl:px-[18vw] pt-10 md:pt-18 md:-mt-1">
         <nav aria-label="Breadcrumb" className="mb-4">
           <ol className="flex items-center gap-1 text-[14px] font-normal text-gray-300 list-none p-0 m-0">
             <li>
@@ -323,7 +323,7 @@ ${resumeUrl ? `\nResume: ${resumeUrl}` : ""}
       {config?.position_photos && config.position_photos.length > 0 && (
         <section
           aria-labelledby="positions-heading"
-          className="max-w-293.75 mx-auto px-4 md:px-8 pt-1 pb-10"
+          className="max-w-293.75 mx-auto px-4 md:px-8 xl:max-w-none xl:px-[18vw] pt-1 pb-10"
         >
           <div className="text-center mb-8 md:mb-10">
             <h2

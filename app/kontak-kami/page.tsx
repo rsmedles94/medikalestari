@@ -70,7 +70,7 @@ const KontakKamiContent = ({ initialEmail }: KontakKamiContentProps) => {
 
   return (
     <main className="min-h-screen bg-[#f8fafc] text-slate-700 pb-20 font-sans">
-      <div className="max-w-[1172px] mx-auto px-4 md:px-8">
+      <div className="max-w-[1172px] mx-auto px-4 md:px-8 xl:max-w-none xl:px-[18vw]">
         {/* header & breadcrumb */}
         <header className="pt-8 md:pt-16 pb-2">
           <nav

@@ -290,15 +290,15 @@ const NavbarClient: React.FC<NavbarClientProps> = ({ logoNode }) => {
   const adminLabel = isAuthenticated ? "Dashboard" : "Masuk";
 
   return (
-    <header className="fixed left-0 right-0 top-0 z-50 w-full bg-white font-sans md:border-b md:border-gray-200 md:shadow-xs">
+    <header className="fixed left-0 right-0 top-0 z-50 w-full bg-white font-sans lg:border-b lg:border-gray-200 lg:shadow-xs">
       {/* mobile (< md): menu, search, scroll lock ada di NavbarMobile */}
       <NavbarMobile logoNode={logoNode} />
 
       {/* tablet & desktop (>= md): ukuran menyesuaikan md / lg / xl */}
-      <div className="hidden md:block">
+      <div className="hidden lg:block">
         {/* utility bar */}
         <div className="bg-[#003f88] text-[12px] font-normal text-white">
-          <div className="mx-auto flex h-7 max-w-[1280px] items-stretch justify-between pl-4 lg:pl-6">
+          <div className="flex h-7 items-stretch justify-between pl-4 lg:pl-6 xl:px-[16vw]">
             {/* quick links */}
             <nav aria-label="Tautan cepat">
               <ul className="flex h-full items-center gap-4 lg:gap-6">
@@ -367,7 +367,7 @@ const NavbarClient: React.FC<NavbarClientProps> = ({ logoNode }) => {
 
         {/* main bar */}
         <div className="relative bg-white">
-          <div className="mx-auto flex min-h-[96px] max-w-[1310px] items-center justify-between gap-4 px-4 py-5 lg:gap-6 lg:px-6">
+          <div className="flex min-h-[96px] items-center justify-between gap-4 px-4 py-5 lg:gap-6 lg:px-6 xl:px-[16vw]">
             {/* logo: skala 100% di tablet, 110% di laptop, 120% di desktop */}
             <Link
               href="/"
@@ -531,7 +531,7 @@ const NavbarClient: React.FC<NavbarClientProps> = ({ logoNode }) => {
                 isScrolled ? "top-[calc(100%-14px)]" : "top-[calc(100%-46px)]"
               }`}
             >
-              <div className="pointer-events-auto relative mx-auto flex h-auto min-h-[240px] max-h-[80vh] w-full max-w-[1600px] overflow-y-auto border border-gray-200 bg-white px-6 py-8 antialiased shadow-2xl lg:px-10 lg:py-10 xl:h-[300px] xl:px-12 xl:py-12 2xl:px-[100px]">
+              <div className="pointer-events-auto relative flex h-auto min-h-[240px] max-h-[80vh] w-full overflow-y-auto border border-gray-200 bg-white px-6 py-8 antialiased shadow-2xl lg:px-10 lg:py-10 xl:h-[300px] xl:px-12 xl:py-12 2xl:px-[100px]">
                 {/* close */}
                 <button
                   type="button"

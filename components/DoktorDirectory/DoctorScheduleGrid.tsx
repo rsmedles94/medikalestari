@@ -263,7 +263,15 @@ function DoctorName({
           <span className="sr-only">Sedang cuti</span>
         </span>
       )}
-      {live && <span className="sr-only"> (sedang praktik)</span>}
+      {live && (
+        <span
+          title="Sedang praktik"
+          className="ml-1.5 font-bold text-green-600"
+        >
+          <span aria-hidden="true">(P)</span>
+          <span className="sr-only">Sedang praktik</span>
+        </span>
+      )}
     </>
   );
 }

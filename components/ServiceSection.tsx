@@ -372,7 +372,7 @@ export default function ServiceSection() {
       aria-labelledby="review-heading"
       className="w-full overflow-clip bg-[#3D8ECB] py-16 font-sans md:py-20"
     >
-      <div className="mx-auto max-w-[1180px] px-4 md:px-8">
+      <div className="mx-auto max-w-[1180px] px-4 md:px-8 xl:max-w-none xl:px-[18vw]">
         <header className="mb-12 text-center">
           <Reveal>
             <h2

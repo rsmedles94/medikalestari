@@ -214,7 +214,7 @@ export default function PromoPage() {
         </div>
 
         {/* Content */}
-        <div className="relative z-10 max-w-[1180px] mx-auto px-4 sm:px-6 lg:px-8 md:px-8">
+        <div className="relative z-10 max-w-[1180px] mx-auto px-4 sm:px-6 lg:px-8 md:px-8 xl:max-w-none xl:px-[18vw]">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-1 text-[14px] font-normal text-gray-300 mb-6 -mt-4">
             <Link
@@ -241,8 +241,8 @@ export default function PromoPage() {
       </section>
 
       {/* Grid Promo Cards */}
-      <section className="relative w-full py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white pb-24 sm:pb-20 lg:pb-16">
-        <div className="max-w-[1180px] mx-auto md:px-8">
+      <section className="relative w-full py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8 xl:px-[18vw] bg-white pb-24 sm:pb-20 lg:pb-16">
+        <div className="max-w-[1180px] mx-auto md:px-8 xl:max-w-none xl:px-0">
           <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6">
             {isLoading
               ? Array.from({ length: 12 }).map((_, idx) => (

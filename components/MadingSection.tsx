@@ -154,8 +154,8 @@ const MadingSection = memo(() => {
 
   return (
     /* Background menggunakan gradient: setengah ke atas transparan, setengah ke bawah biru */
-    <section className="w-full bg-gradient-to-b from-transparent from-50% to-[#003f88] to-50% py-8 md:py-16 px-4 md:px-8">
-      <div className="max-w-[1110px] mx-auto">
+    <section className="w-full bg-gradient-to-b from-transparent from-50% to-[#003f88] to-50% py-8 md:py-16 px-4 md:px-8 xl:px-[18vw]">
+      <div className="max-w-[1110px] mx-auto xl:max-w-none">
         {/* Header Navigation - Judul & Tab Berwarna Biru */}
         <div className="flex items-center justify-between mb-8 ">
           <motion.h2
@@ -315,7 +315,7 @@ const MadingSection = memo(() => {
                         >
                           {activeTab === "Informasi" ? (
                             /* --- Informasi --- */
-                            <div className="bg-white border border-gray-200 flex flex-col overflow-hidden shadow-sm h-[550px] relative group">
+                            <div className="bg-white border border-gray-200 flex flex-col overflow-hidden shadow-sm min-h-[550px] h-full relative group">
                               {/* Header Nickname & Tanggal */}
                               <div className="p-2 md:p-3 flex items-center justify-between shrink-0">
                                 <div className="flex items-center gap-2 min-w-0">
@@ -418,7 +418,7 @@ const MadingSection = memo(() => {
                             </div>
                           ) : (
                             /* --- Event --- */
-                            <div className="bg-white overflow-hidden border border-gray-100 flex flex-col group transition-all hover:shadow-md h-[550px] relative">
+                            <div className="bg-white overflow-hidden border border-gray-100 flex flex-col group transition-all hover:shadow-md min-h-[550px] h-full relative">
                               <a
                                 href={item.link || "#"}
                                 target="_blank"

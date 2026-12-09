@@ -232,7 +232,7 @@ export const HeroSection = () => {
   };
 
   return (
-    <section className="relative isolate w-full bg-transparent mb-12 md:mb-24 z-30">
+    <section className="relative isolate w-full bg-transparent mb-12 md:mb-0 lg:mb-24 z-30">
       {/* Banner desktop */}
       <section
         aria-label="Hero banner carousel"

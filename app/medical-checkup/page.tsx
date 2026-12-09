@@ -10,7 +10,7 @@ export default function MedicalCheckup() {
   return (
     <main className="min-h-screen bg-white mb-20">
       {/* Breadcrumb */}
-      <div className="max-w-[1175px] mx-auto px-4 md:px-8 pt-8 md:pt-16">
+      <div className="max-w-[1175px] mx-auto px-4 md:px-8 pt-8 md:pt-16 xl:max-w-none xl:px-[18vw]">
         <nav aria-label="Breadcrumb">
           <ol className="flex items-center gap-1 text-sm font-normal text-gray-300 ">
             <li>
@@ -31,7 +31,7 @@ export default function MedicalCheckup() {
         </nav>
       </div>
 
-      <div className="max-w-6xl mx-auto px-4">
+      <div className="max-w-6xl mx-auto px-4 xl:max-w-none xl:px-[18vw]">
         {/* Header Section */}
         <header className="py-4">
           <h1 className="text-3xl md:text-4xl font-bold text-black mb-2">

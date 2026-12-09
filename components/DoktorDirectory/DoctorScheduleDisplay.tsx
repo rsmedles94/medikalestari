@@ -31,7 +31,6 @@ export default function DoctorScheduleDisplay({
         {/* Status cuti Badge */}
         {doctorStatus === "cuti" && (
           <div className="absolute -top-2 -right-4 z-10">
-            <span className="text-red-500 font-bold text-5xl">c</span>
           </div>
         )}
 

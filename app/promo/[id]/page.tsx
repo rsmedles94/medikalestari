@@ -455,7 +455,7 @@ export default function PromoDetailPage() {
 
   return (
     <div className="w-full min-h-screen bg-white">
-      <main className="max-w-[1175px] mx-auto px-4 md:px-8">
+      <main className="max-w-[1175px] mx-auto px-4 md:px-8 xl:max-w-none xl:px-[18vw]">
         {/* Breadcrumb & Header */}
         <header className="mb-8 md:mb-12 border-b border-slate-100 pb-6 pt-8 md:pt-17">
           <nav

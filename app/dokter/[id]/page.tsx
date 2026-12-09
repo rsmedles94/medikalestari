@@ -27,12 +27,10 @@ const DoctorDetailPage = () => {
   const [loading, setLoading] = useState(true);
   const [showBookingForm, setShowBookingForm] = useState(false);
 
-  // Reset scroll ke atas saat halaman dibuka
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
-  // Ambil data dokter dan jadwal
   useEffect(() => {
     const loadData = async () => {
       try {
@@ -59,10 +57,11 @@ const DoctorDetailPage = () => {
   if (loading) return <DoctorDetailSkeleton />;
   if (!doctor) return null;
 
+  const isOnLeave = doctor.status === "cuti";
+
   return (
     <main className="min-h-screen bg-white text-[#1A1A1A]">
-      <div className="max-w-6xl mx-auto px-5 py-12">
-        {/* Navigasi Breadcrumb */}
+      <div className="max-w-6xl mx-auto px-5 py-12 xl:max-w-none xl:px-[18vw]">
         <header className="md:pt-16 pb-12 -mt-3 md:-mt-11">
           <nav aria-label="Breadcrumb">
             <ol className="flex items-center gap-2 text-[12px] md:text-[14px] font-normal text-gray-600">
@@ -97,45 +96,37 @@ const DoctorDetailPage = () => {
           </nav>
         </header>
 
-        {/* Konten Utama */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start -mt-2 md:mt-2">
-          {/* Sidebar Foto & Medsos */}
           <aside className="lg:col-span-4 lg:sticky lg:top-60 flex flex-col items-center">
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
-              whileHover={{ scale: 1.2 }}
+              whileHover={isOnLeave ? undefined : { scale: 1.2 }}
               transition={{
                 type: "spring",
                 stiffness: 300,
                 damping: 25,
               }}
-              className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden  bg-slate-50 cursor-crosshair"
+              className={`relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden bg-slate-50 ${
+                isOnLeave ? "cursor-default" : "cursor-crosshair"
+              }`}
             >
               <Image
                 src={doctor.image_url || "/placeholder-doctor.jpg"}
                 alt={doctor.name}
                 fill
-                className="object-cover"
+                className={`object-cover ${
+                  isOnLeave ? "grayscale opacity-60" : ""
+                }`}
                 priority
               />
             </motion.div>
 
-            {doctor?.status === "cuti" && (
-              <div className="absolute inset-0 z-30 flex items-center justify-center pointer-events-none">
-                <span className="text-7xl md:text-9xl text-red-400 italic font-extrabold opacity-90">
-                  cuti
-                </span>
-              </div>
-            )}
-
-            {/* Ikon Medsos */}
             <div className="mt-10 flex flex-col items-center gap-4">
               <p className="text-[12px] font-bold text-slate-600 uppercase">
                 Profil Dokter
               </p>
               <div className="flex gap-4">
-                {/* WhatsApp */}
                 <a
                   href="#"
                   aria-label="WhatsApp"
@@ -149,7 +140,6 @@ const DoctorDetailPage = () => {
                   </svg>
                 </a>
 
-                {/* Instagram */}
                 <a
                   href="#"
                   aria-label="Instagram"
@@ -163,7 +153,6 @@ const DoctorDetailPage = () => {
                   </svg>
                 </a>
 
-                {/* LinkedIn */}
                 <a
                   href="#"
                   aria-label="LinkedIn"
@@ -180,33 +169,38 @@ const DoctorDetailPage = () => {
             </div>
           </aside>
 
-          {/* Detail Info & Jadwal */}
           <article className="lg:col-span-8">
             <motion.div
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.5 }}
             >
-              {/* Profil Dokter */}
               <header className="mb-10">
                 <h1 className="text-3xl md:text-5xl font-bold text-gray-700 mb-2 tracking-tight">
                   {doctor.name}
+                  {isOnLeave && (
+                    <span
+                      title="Cuti"
+                      className="ml-3 align-middle text-2xl md:text-3xl font-bold text-red-600"
+                    >
+                      <span aria-hidden="true">(C)</span>
+                      <span className="sr-only">Sedang cuti</span>
+                    </span>
+                  )}
                 </h1>
                 <p className="text-xl text-slate-400 font-medium">
                   {doctor.specialty}
                 </p>
               </header>
 
-              {/* Jadwal Praktik */}
               <section className="pt-5 border-t border-slate-100">
                 <DoctorScheduleDisplay
                   schedules={schedules}
                   onBooking={() => setShowBookingForm(true)}
-                  doctorStatus={doctor?.status}
+                  doctorStatus={doctor.status}
                 />
               </section>
 
-              {/* Rekomendasi Dokter */}
               {recommendedDoctors.length > 0 && (
                 <section>
                   <DoctorRecommendation
@@ -221,7 +215,6 @@ const DoctorDetailPage = () => {
         </div>
       </div>
 
-      {/* Modal Booking */}
       {showBookingForm && (
         <BookingForm
           doctorName={doctor.name}

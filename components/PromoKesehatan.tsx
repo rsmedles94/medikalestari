@@ -394,11 +394,11 @@ function PromoSection() {
   return (
     <section
       aria-labelledby="promo-heading"
-      className="relative z-10 w-full px-4 pb-20 sm:px-6 lg:px-8"
+      className="relative z-10 w-full px-4 pb-20 sm:px-6 lg:px-8 xl:px-[18vw]"
     >
       <div className="absolute inset-x-0 bottom-0 top-1/3 z-0 bg-white" />
 
-      <div className="relative z-10 mx-auto max-w-[1116px]">
+      <div className="relative z-10 mx-auto max-w-[1116px] xl:max-w-none">
         <Reveal className="mb-8">
           <h2
             id="promo-heading"
@@ -464,9 +464,9 @@ function WelcomeSection() {
   return (
     <section
       aria-labelledby="welcome-heading"
-      className="relative z-10 w-full px-4 pb-16 pt-20 text-white sm:px-6 lg:px-8"
+      className="relative z-10 w-full px-4 pb-16 pt-20 text-white sm:px-6 lg:px-8 xl:px-[18vw]"
     >
-      <div className="mx-auto max-w-[1116px]">
+      <div className="mx-auto max-w-[1116px] xl:max-w-none">
         <header className="mb-16 text-center">
           <Reveal y={20}>
             <Image
