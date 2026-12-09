@@ -72,7 +72,7 @@ function notifyUpdateAvailable(): void {
   // Optional: Show notification
   if (Notification.permission === "granted") {
     new Notification("Update Tersedia", {
-      body: "Versi terbaru website sudah siap. Silakan refresh halaman.",
+      body: "Hi,Selamat Datang di Rumah Sakit Medika Lestari Ciledug.",
       icon: "/favicon.ico",
     });
   }

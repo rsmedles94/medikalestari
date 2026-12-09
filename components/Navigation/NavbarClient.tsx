@@ -105,7 +105,7 @@ const MEGA_MENUS: MegaMenu[] = [
 
 // ukuran teks menyesuaikan layar: tablet 15px, laptop 17px, desktop 20px
 const MENU_ITEM_CLASS =
-  "cursor-pointer text-left text-[15px] font-light leading-snug text-black lg:text-[17px] xl:text-[20px]";
+  "cursor-pointer text-left text-[15px] font-light leading-snug text-black lg:text-[17px] xl:text-[18px] min-[1700px]:text-[20px]";
 
 // tablet (md): kolom dibuat 2 / 3 per baris agar teks tidak sempit;
 // laptop ke atas (lg+): semua kolom sejajar dengan lebar maksimal 300px
@@ -531,12 +531,12 @@ const NavbarClient: React.FC<NavbarClientProps> = ({ logoNode }) => {
                 isScrolled ? "top-[calc(100%-14px)]" : "top-[calc(100%-46px)]"
               }`}
             >
-              <div className="pointer-events-auto relative flex h-auto min-h-[240px] max-h-[80vh] w-full overflow-y-auto border border-gray-200 bg-white px-6 py-8 antialiased shadow-2xl lg:px-10 lg:py-10 xl:h-[300px] xl:px-12 xl:py-12 2xl:px-[100px]">
+              <div className="pointer-events-auto relative flex h-auto min-h-[200px] max-h-[80vh] w-full overflow-y-auto border border-gray-200 bg-white px-6 py-8 antialiased shadow-2xl lg:px-10 lg:py-8 xl:h-[230px] xl:px-12 xl:py-8 min-[1700px]:h-[300px] min-[1700px]:py-12 2xl:px-[100px]">
                 {/* close */}
                 <button
                   type="button"
                   onClick={closeMenu}
-                  className="absolute right-6 top-6 -mr-1 -mt-1 cursor-pointer p-1 text-black lg:right-10 lg:top-10 xl:right-12 xl:top-12 2xl:right-[100px]"
+                  className="absolute right-6 top-6 -mr-1 -mt-1 cursor-pointer p-1 text-black lg:right-10 lg:top-8 xl:right-12 xl:top-8 min-[1700px]:top-12 2xl:right-[100px]"
                   aria-label="Tutup Menu"
                 >
                   <span
